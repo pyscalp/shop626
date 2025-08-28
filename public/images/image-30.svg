@@ -1,0 +1,7 @@
+<!-- public/images/gallery-1.svg -->
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="#ECF0F1"/>
+<circle cx="100" cy="80" r="40" fill="#7F8C8D"/>
+<path d="M60 160C60 137.909 77.9086 120 100 120C122.091 120 140 137.909 140 160H60Z" fill="#7F8C8D"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2C3E50">Remembrance</text>
+</svg>

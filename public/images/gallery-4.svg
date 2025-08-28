@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="#ECF0F1"/>
+<path d="M50 100C50 77.9086 67.9086 60 90 60H110C132.091 60 150 77.9086 150 100V140H50V100Z" fill="#7F8C8D"/>
+<circle cx="100" cy="100" r="15" fill="#E6B325"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2C3E50">Support</text>
+</svg>
